@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1E3A5F">
+  <meta name="description" content="客語多國語拼音對照查詢與歌曲創作靈感工具。">
+  <title>客語拼音對照與歌曲創作靈感網頁</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#top"><span class="brand-mark">客</span><span>山歌・字音・靈感</span></a><div class="dialect-switch" role="group" aria-label="選擇客語腔調"><span class="switch-label">拼音腔調</span><button class="dialect-btn is-active" type="button" data-dialect="sixian" aria-pressed="true">四縣腔</button><button class="dialect-btn" type="button" data-dialect="hailu" aria-pressed="false">海陸腔</button></div></header>
+  <main id="top">
+    <section class="hero"><div class="hero-copy"><p class="eyebrow">HAKKA SOUND STUDIO · 客語聲音採集室</p><h1>讓客語的聲音，<br><em>成為下一首歌。</em></h1><p class="hero-desc">查一個字的聲音，接住一段記憶。從拼音、語意到旋律靈感，為每一次創作找到起點。</p><a class="hero-link" href="#dictionary">探索詞彙 <span>↓</span></a></div><div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="hill hill-back"></div><div class="hill hill-front"></div><span class="art-label">山歌仔・四季聲</span><span class="flower flower-one">✳</span><span class="flower flower-two">✳</span><span class="art-note">♪</span></div><div class="hero-index">01 <span></span> 02</div></section>
+    <section class="dictionary section-wrap" id="dictionary"><div class="section-heading"><div><p class="eyebrow">01 / SOUND LIBRARY</p><h2>客語多國語拼音對照</h2><p class="section-intro">收集日常裡的客家詞彙，聽見每個字的不同讀法。</p></div><div class="word-count"><strong id="word-count">24</strong><span>個詞彙</span></div></div>
+      <div class="search-row"><label class="search-box"><span>⌕</span><input id="search-input" type="search" placeholder="搜尋漢字、拼音或釋義…" autocomplete="off" aria-label="搜尋詞彙"><kbd>⌘ K</kbd></label><span class="search-hint">試試「月光」或「ngai」</span></div><div class="filter-list" role="group" aria-label="詞彙分類篩選"><button class="filter-chip is-active" type="button" data-category="全部" aria-pressed="true">全部 <span>24</span></button><button class="filter-chip" type="button" data-category="文化意象">文化意象</button><button class="filter-chip" type="button" data-category="自然風景">自然風景</button><button class="filter-chip" type="button" data-category="情感抒發">情感抒發</button><button class="filter-chip" type="button" data-category="日常問候">日常問候</button></div><div id="word-grid" class="word-grid" aria-live="polite"></div><p class="data-note">拼音與近似音供創作參考；實際讀音可能因地區與個人習慣略有不同。</p></section>
+    <section class="creator" id="creator"><div class="creator-inner"><div class="creator-intro"><p class="eyebrow">02 / SONG SEED GENERATOR</p><h2>把靈感，<br>寫成一首山城的歌。</h2><p>選一個場景、一種聲音，再讓客語帶著故事慢慢長出來。</p><div class="creator-stamp"><span>客語</span><span>創作中</span><b>✳</b></div></div><div class="generator-panel"><div class="select-grid"><label class="select-field"><span>01 <b>主題</b></span><select id="theme-select"><option>油桐花落</option><option>山城茶香</option><option>離鄉遊子</option><option>老街黃昏</option><option>藍染記憶</option><option>庄頭个月光</option></select></label><label class="select-field"><span>02 <b>曲風</b></span><select id="style-select"><option>客家新民謠 Indie Folk</option><option>Lo-fi Hip Hop</option><option>抒情流行 Ballad</option><option>輕搖滾 Pop Rock</option><option>電子氛圍 Chillwave</option></select></label><label class="select-field"><span>03 <b>情緒與節奏</b></span><select id="mood-select"><option>溫暖懷舊 · 85 BPM</option><option>輕快治癒 · 110 BPM</option><option>深情思念 · 72 BPM</option><option>靜謐沉澱 · 78 BPM</option></select></label></div><div class="generator-actions"><button id="random-button" class="button button-quiet" type="button">🎲 隨機靈感骰子</button><button id="generate-button" class="button button-primary" type="button">產生創作提示 <span>↗</span></button></div><div id="result-panel" class="result-panel" aria-live="polite"><div class="result-empty"><span class="empty-icon">♫</span><p>你的下一首歌，正在等一句開始。</p><span>選好靈感後，按下「產生創作提示」</span></div></div></div></div></section>
+    <section class="closing section-wrap"><span class="closing-mark">✳</span><p>一字一句，都是回家的路。</p><span>用聲音記下，咱个故事。</span></section>
+  </main><footer><span>HAKKA SOUND STUDIO</span><span>為客語創作留一個位置。 <a href="#top">回到頂端 ↑</a></span></footer><div id="toast" class="toast" role="status" aria-live="polite">✓ <span>已複製到剪貼簿！</span></div>
+</body></html>
